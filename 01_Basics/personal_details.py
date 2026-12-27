@@ -1,2 +1,2 @@
-# 9. Print your name, age, and course together. 
-print("Keya",17,"IITM PYthon Playlist")
+# 9. Print a sample name, age, and course together.
+print("Alex", 18, "B.Tech CSE")
