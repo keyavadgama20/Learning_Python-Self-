@@ -10,16 +10,31 @@ This repository documents my progress as I learn Python through small programmin
 ├── print_age.py
 ├── print_clg_name.py
 ├── print_hello.py
-├── p5.py
-├── ...
-└── p20.py
+├── multiple_messages.py
+├── name_and_age.py
+├── two_numbers.py
+├── words_with_space.py
+├── personal_details.py
+├── three_numbers.py
+├── addition.py
+├── subtraction.py
+├── multiplication.py
+├── division.py
+├── exponentiation.py
+├── operator_precedence.py
+├── formatted_introduction.py
+├── favorite_subjects.py
+├── basic_arithmetic_operations.py
+└── mini_introduction.py
 ```
 
 ## What I'm practicing
 
 - Basic output with `print()`
+- Printing text and numbers
+- Basic arithmetic operations
+- Understanding operator precedence
 - Writing and running Python scripts
-- Building programming fundamentals through short exercises
 
 ## Run an exercise
 
