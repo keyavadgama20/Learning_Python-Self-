@@ -8,6 +8,7 @@ This repository documents my progress as I learn Python through small programmin
 01_Basics/
 02_Variables_Data_Types_Input/
 03_Conditional_Statements/
+04_Loops/
 ```
 
 Each topic folder contains a README and numbered Python exercises.
@@ -18,14 +19,16 @@ Each topic folder contains a README and numbered Python exercises.
 - Type conversion, user input, and formatted output
 - Conditional statements: `if`, `elif`, and `else`
 - Nested conditions and logical operators
-- Small problem-solving programs
+- Iteration with `for` and `while` loops
+- `range()`, `break`, `continue`, and nested loops
+- Small number-based and pattern-printing problems
 
 ## Run an exercise
 
 From the repository root, run:
 
 ```bash
-python 03_Conditional_Statements/01_if_statement.py
+python 04_Loops/01_while_loop.py
 ```
 
 Replace the path with the exercise you want to run.
