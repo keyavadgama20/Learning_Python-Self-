@@ -28,9 +28,25 @@ This repository documents my progress as I learn Python through small programmin
 └── mini_introduction.py
 ```
 
+02_Variables_Data_Types_Input/
+├── README.md
+├── 01_variables_and_assignment.py
+├── 02_numeric_data_types.py
+├── 03_string_operations.py
+├── 04_boolean_values.py
+├── 05_type_conversion.py
+├── 06_user_input.py
+├── 07_numeric_input.py
+├── 08_formatted_output.py
+├── 09_multiple_assignment.py
+└── 10_simple_profile.py
+```
+
 ## What I'm practicing
 
 - Basic output with `print()`
+- Variables, data types, and type conversion
+- User input and formatted output
 - Printing text and numbers
 - Basic arithmetic operations
 - Understanding operator precedence
